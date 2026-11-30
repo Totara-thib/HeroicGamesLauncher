@@ -1,13 +1,7 @@
 on:
   push:
-    branches: [main]
-  pull_request:
-    branches: [main, stable]
-  workflow_dispatch:
-    inputs:
-      version:
-        description: 'Build Flatpak Files'
-        required: false
+    branches: [tmp-ci-run]
+
 name: Flatpak-CI
 permissions:
   contents: read

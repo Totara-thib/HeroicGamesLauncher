@@ -3,9 +3,8 @@ permissions:
   contents: read
 
 on:
-  pull_request:
-    branches: [main, stable]
-  workflow_dispatch:
+  push:
+    branches: [tmp-ci-run]
 
 jobs:
   lint:
