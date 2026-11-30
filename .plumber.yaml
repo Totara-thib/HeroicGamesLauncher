@@ -23,8 +23,8 @@ github:
     actionsMustNotBeArchived:
       enabled: false
 
-    # Off for now: the flatpak build and AUR release containers track
-    # distro tags (gnome-48, archlinux) by design. Worth revisiting if
-    # those move to digest pins.
+    # Off for now: the flatpak build, AUR release and storybook jobs run
+    # their containers by tag (gnome-48, archlinux, a Playwright version)
+    # by design. Worth revisiting if those move to digest pins.
     containerImageMustNotUseForbiddenTags:
       enabled: false
